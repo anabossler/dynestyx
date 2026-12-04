@@ -177,11 +177,11 @@ Welcome to the `dynestyx` examples page
 
     <!-- Thumbnail source: cell ee4d1279, output 3. Trimmed and padded. -->
 
--   ![Online estimates of a fixed autoregressive parameter from two ensemble Kalman filters against the exact grid posterior: with default inflation the estimate wanders and its band stays wide, without inflation it matches](assets/gallery/augmented_state_online_estimation.png)
+-   ![Online estimates of US inflation persistence from 1959 to 2009 with three levels of parameter noise: with almost none the estimate stays near 0.93, with more it falls after the early 1980s](assets/gallery/augmented_state_online_estimation.png)
 
-    **[Online state and parameter estimation with an augmented state](tutorials/state_space_models/augmented_state_online_estimation.ipynb)**
+    **[Online state and parameter estimation: from simulated dynamics to US inflation](tutorials/state_space_models/augmented_state_online_estimation.ipynb)**
 
-    <!-- Thumbnail source: cell 14dbf024, output 2. Trimmed and padded. -->
+    <!-- Thumbnail source: cell drift-runs, output 1. Trimmed and padded. -->
 
 </div>
 

@@ -217,6 +217,14 @@ Welcome to the `dynestyx` examples page
 
 <div class="grid cards" markdown>
 
+-   ![Joint posterior of the level shift and attenuation contracting after 200 survey respondents, beside the target national share and its credible interval updated batch by batch](assets/gallery/bvs_sequential_surveys.png)
+
+    **[Sequential Bayesian evidence transfer](deep_dives/bvs_sequential_surveys.ipynb)**
+
+    Update transferred survey evidence one batch of respondents at a time with a particle filter, and check it against a grid posterior.
+
+    <!-- Thumbnail source: re-plotted from the grid posterior and importance-sampling particles of the default experiment. -->
+
 -   ![Noisy observations over the central ODE trajectory and a joint scatter of EnKF-based posterior draws along the exchange-rate ridge](assets/gallery/two_compartment_pk_nuts.png)
 
     **[Two-compartment pharmacokinetics with NUTS](deep_dives/two_compartment_pk_nuts.ipynb)**
